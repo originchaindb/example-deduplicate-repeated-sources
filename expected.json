@@ -1,0 +1,26 @@
+[
+  [
+    {
+      "id": "A",
+      "origin": "Guide"
+    },
+    {
+      "id": "B",
+      "origin": "Guide"
+    },
+    {
+      "id": "C",
+      "origin": "Poster"
+    }
+  ],
+  [
+    {
+      "origin": "Guide",
+      "body": "bring a pencil"
+    },
+    {
+      "origin": "Poster",
+      "body": "bring a notebook"
+    }
+  ]
+]
