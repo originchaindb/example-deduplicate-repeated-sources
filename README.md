@@ -1,6 +1,6 @@
 # Deduplicate repeated sources
 
-**Community workshops** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3608) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#deduplicate-repeated-sources)
+**Community workshops** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3608)
 
 **Do three search hits mean three useful notes?** A workshop helper has limited space for instructions. The same note copied twice can crowd out a different item participants really need.
 
